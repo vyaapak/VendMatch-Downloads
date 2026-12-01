@@ -1,8 +1,7 @@
 # VendMatch AI for Windows
 
 Download VendMatch AI, create your own workspace, and import your vendor data.
-This repository distributes installers and client instructions. The development
-repository remains separate.
+This repository distributes installers and client instructions. 
 
 ## Download
 
