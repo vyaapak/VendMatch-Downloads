@@ -1,73 +1,67 @@
-# VendMatch AI for Windows
+# VendMatch for Windows
 
-Download VendMatch AI, create your own workspace, and import your vendor data.
-This repository distributes installers and client instructions. 
+Download VendMatch, create your own workspace, and import your vendor data.
+This repository distributes client installers and instructions. The development
+repository and its history remain separate.
 
-## Download
+## Native Windows pilot — 2026.12.4.1
 
-Choose **one** installer for Windows 10 or 11, 64-bit x64:
+[Download Native Windows Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.4.1/VendMatch-Native-Windows-Setup.exe)
 
-| Option | Download | Opens in |
-| --- | --- | --- |
-| Desktop | [Download Desktop Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.1.1/VendMatch-AI-Desktop-Setup.exe) | A dedicated Windows application window |
-| Browser | [Download Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.1.1/VendMatch-AI-Browser-Setup.exe) | Your default browser on this laptop |
+[Release notes and downloads](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.4.1)
+· [Getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.4.1/GETTING_STARTED_NATIVE.txt)
+· [SHA-256 checksums](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.4.1/SHA256SUMS.txt)
 
-[Release and all downloads](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.1.1)
-· [Getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.1.1/GETTING_STARTED.txt)
-· [SHA-256 checksums](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.1.1/SHA256SUMS.txt)
+Windows 10/11 x64 with .NET Framework 4.8 is required. Python is included.
+The native interface uses Windows controls; it does not need WebView2 or an
+embedded browser. This is an **unsigned pilot**; follow your company's security
+policy for unknown-publisher prompts.
 
-## Get started
+1. Run Setup for your Windows user, then open **VendMatch Native** from Start.
+2. On first run, use the local setup-token file identified on the sign-in screen
+   to create your own first administrator. The Start-menu **Open data folder**
+   shortcut opens its location. Organization code is `default`.
+3. Import your own workbook with **Import vendor file** and its file structure.
+4. For hosted chat, the **first installation administrator** opens **Chat Agent →
+   Set API key**. Enter your own funded OpenAI project key. It is saved locally in
+   `app/data/.env` and reused after restart. **Change API key** replaces it later.
+   Other users can use chat but cannot change the shared installation key.
 
-1. Download and run your chosen Setup executable. Install for your Windows user.
-2. Open **VendMatch AI Desktop** or **VendMatch AI Browser** from the Start menu.
-3. Enter your own OpenAI project API key in the local prompt to enable hosted chat.
-   Press Enter without a key to use matching and review without hosted chat.
-4. Follow the first-run setup page. It identifies a local setup-token file; use that
-   token to create your organization and first administrator.
-5. Create reviewer accounts, then import your own vendor workbook.
+A fresh installation contains **no vendor files, accounts, history or API key**.
+Default folder: `%LOCALAPPDATA%\Programs\VendMatch Native`.
+This version installs separately from the previous Desktop/Browser edition and
+does not automatically migrate that edition's workspace. Each laptop has its own
+local data. Close other native copies before launching another.
 
-Python is included. Desktop Setup offers to install Microsoft's WebView2 Runtime
-if missing, which requires an internet connection. Your IT policies may require
-administrator assistance for dependencies or security approval.
+The saved key is plaintext in the local data folder; keep that folder private.
+Hosted chat requires internet access; OpenAI API charges are separate. Questions
+and selected evidence are sent to OpenAI. Conversations are private to the
+signed-in user. AI answers and duplicate candidates require human review; no web
+research is enabled.
 
-## Fresh workspace and local data
+Before updating, close VendMatch and back up the complete `app/data` folder.
+Install updates for the same Windows user into the same folder. Updates and
+uninstall retain data, accounts and the saved key. Reinstalling there reuses them.
 
-A fresh installation contains **no vendor data, accounts, API keys or decision history**.
-Desktop and Browser are two interfaces to the same application and installation folder;
-installing both does not create two separate datasets.
+Verification includes automated native UI/workflow, key persistence/permissions,
+live OpenAI chat with fictional data, and installer/runtime/update/uninstall tests
+on the development Windows system. Test on a separate client laptop before broad
+rollout. Data Quality is deferred; large-import memory/performance work remains
+outstanding, including some 100,000-row imports. This release does not claim to
+resolve all large-file crashes.
 
-The browser option runs a local service on this laptop. It is not a hosted website,
-and different laptops do not automatically share their data. Close other VendMatch
-copies before launching; the client installation uses `http://127.0.0.1:8766`.
-Keep the Browser launcher window open while working.
+## Earlier browser and embedded-browser desktop pilot
 
-Default folder: `%LOCALAPPDATA%\Programs\VendMatch AI`.
-Vendor data, accounts and review history are kept in its `app\data` folder.
-Hosted Chat Agent requires internet access and your own OpenAI key; OpenAI API charges
-are separate. Selected questions and evidence are sent to OpenAI when hosted chat is used.
-The key entered in the launcher is not saved by VendMatch.
+The earlier **2026.12.1.1** release remains available unchanged:
 
-## Updates and uninstall
+| Edition | Download |
+| --- | --- |
+| Earlier Desktop | [Desktop Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.1.1/VendMatch-AI-Desktop-Setup.exe) |
+| Earlier Browser | [Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.1.1/VendMatch-AI-Browser-Setup.exe) |
 
-Close VendMatch and back up the complete `app\data` folder before an update.
-Install updates for the same Windows user into the same folder. Updates retain data;
-they do not reset an existing workspace. Uninstall through Windows Settings > Apps.
-Uninstall retains the data folder, so reinstalling into the same folder restores
-access to the retained workspace.
+[Earlier release and setup instructions](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.1.1).
+The earlier Desktop uses WebView2. The Browser edition runs a service on the
+client laptop, rather than deploying an internet-hosted website. The new native
+release does not update those older installers.
 
-## Pilot build
-
-Version **2026.12.1.1** is an **unsigned pilot installer**. Windows or company security
-software may show an unknown-publisher warning or require IT approval. Verify the
-download against the published checksum and follow your organization's policy.
-
-Fresh installation, bundled runtime/first-run setup, an upgrade between Browser and
-Desktop, and data-preserving uninstall were tested on the development Windows system.
-A separate clean client laptop acceptance test is still recommended before broad rollout.
-
-Potential duplicates are candidates for human review, not confirmed duplicate vendors.
-Web research is not enabled. Matching groups with more than 100 vendors are excluded
-by the current workbook safeguard. Phone matches use the last 10 digits; email-domain
-matches are labelled separately; address lines are optional review context.
-
-Third-party software retains its own license notices, included with the installation.
+Third-party software retains its included license notices.
