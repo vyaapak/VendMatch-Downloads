@@ -27,6 +27,43 @@ policy for unknown-publisher prompts.
    `app/data/.env` and reused after restart. **Change API key** replaces it later.
    Other users can use chat but cannot change the shared installation key.
 
+## Create the first administrator
+
+The client creates their own account; there is no default administrator password.
+
+1. Start **VendMatch Native** after a fresh installation. The sign-in window
+   automatically shows the initial setup fields and a **Create administrator** button.
+2. Open **Start → VendMatch Native → Open data folder**. Open the setup-token
+   text file whose name is shown on the sign-in screen. Its default location is
+   `%LOCALAPPDATA%\Programs\VendMatch Native\app\data`.
+3. Copy the token into **Local setup token**. Enter **Organization name**, **Your
+   display name**, **Email**, and your chosen **Password** (12–128 characters).
+   Leave **Organization code** as `default`.
+4. Click **Create administrator**. This creates the first installation
+   administrator and signs them in. The setup token is single-use; it cannot
+   create another first administrator. Later launches show the normal sign-in form.
+
+## Add other users
+
+1. While signed in as the administrator, click **Manage users** at the top right.
+2. On the **Users** tab, click **Create user**.
+3. Enter the user's **Email**, **Display name**, **Role**, and **Initial password**
+   (12–128 characters), then click **Save**. Repeat for each person.
+4. Give each person their email, initial password and organization code (`default`
+   for this organization). Share the password through an appropriate private channel.
+5. They sign in to this same installation with their own account. Under
+   **My account**, they can change their password. The administrator can also
+   change roles, enable/disable users and reset passwords in **Manage users**.
+
+Available roles are **Organization administrator**, **Primary reviewer**,
+**Specialist reviewer**, and **Read-only**. Additional organization administrators
+can manage users, but only the first installation administrator can change the
+shared API key.
+
+These accounts belong to this local installation. Installing VendMatch separately
+on another laptop creates a separate workspace; accounts and data do not
+synchronize automatically.
+
 A fresh installation contains **no vendor files, accounts, history or API key**.
 Default folder: `%LOCALAPPDATA%\Programs\VendMatch Native`.
 This version installs separately from the previous Desktop/Browser edition and
