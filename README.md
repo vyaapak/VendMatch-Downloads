@@ -4,13 +4,19 @@ Download VendMatch, create your own workspace, and import your vendor data.
 This repository distributes client installers and instructions. The development
 repository and its history remain separate.
 
-## Native Windows pilot — 2026.12.4.1
+## Native Windows pilot — 2026.12.4.2
 
-[Download Native Windows Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.4.1/VendMatch-Native-Windows-Setup.exe)
+[Download Native Windows Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.4.2/VendMatch-Native-Windows-Setup.exe)
 
-[Release notes and downloads](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.4.1)
-· [Getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.4.1/GETTING_STARTED_NATIVE.txt)
-· [SHA-256 checksums](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.4.1/SHA256SUMS.txt)
+[Release notes and downloads](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.4.2)
+· [Getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.4.2/GETTING_STARTED_NATIVE.txt)
+· [SHA-256 checksums](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.4.2/SHA256SUMS.txt)
+
+**Updating from native 2026.12.4.1:** this fixes the missing `native_workspace`
+module that caused a server error when loading cases. Close VendMatch, back up
+`app/data`, and install this corrected version into the same native folder.
+You do not need to uninstall or reimport your data. Accounts, batches, decisions
+and the saved key are retained.
 
 Windows 10/11 x64 with .NET Framework 4.8 is required. Python is included.
 The native interface uses Windows controls; it does not need WebView2 or an
@@ -80,9 +86,12 @@ Before updating, close VendMatch and back up the complete `app/data` folder.
 Install updates for the same Windows user into the same folder. Updates and
 uninstall retain data, accounts and the saved key. Reinstalling there reuses them.
 
-Verification includes automated native UI/workflow, key persistence/permissions,
-live OpenAI chat with fictional data, and installer/runtime/update/uninstall tests
-on the development Windows system. Test on a separate client laptop before broad
+The corrected installer is tested with development application imports disabled.
+Checks cover case loading/paging, filters, history, exports, source comparison,
+accounts, saved keys, simulated chat and a real localhost backend, plus fresh
+install and upgrade from 2026.12.4.1 with data retention. The unchanged chat backend
+also passed live OpenAI tests with fictional data before the original release.
+Tests run on the development Windows system. Test on a separate client laptop before broad
 rollout. Data Quality is deferred; large-import memory/performance work remains
 outstanding, including some 100,000-row imports. This release does not claim to
 resolve all large-file crashes.
