@@ -105,10 +105,15 @@ Tests run on the development Windows system. Validate on a client laptop before
 broad rollout. Large-import memory/performance limits remain, including some
 100,000-row imports; this release does not claim to resolve all large-file crashes.
 
-## Updated browser installer — 2026.12.8.1
+## Updated browser installer — 2026.12.8.2
 
-[Download Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.8.1/VendMatch-AI-Browser-Setup.exe)
-· [Browser getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.8.1/GETTING_STARTED_BROWSER.txt)
+[Download Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.8.2/VendMatch-AI-Browser-Setup.exe)
+· [Browser getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.8.2/GETTING_STARTED_BROWSER.txt)
+
+This browser update automatically opens Set API key after the first installation
+administrator signs in when no key is configured. It does not rely on a console
+prompt. Saved keys are reused; Change API key replaces them. Other reviewers ask
+the first administrator to configure the shared connection. No data reset is needed.
 
 The browser installer also includes the Vendor data / Customer data selector and
 customer terminology. Data quality remains available. It runs locally on the laptop,
