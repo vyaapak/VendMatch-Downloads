@@ -1,22 +1,32 @@
 # VendMatch for Windows
 
-Download VendMatch, create your own workspace, and import your vendor data.
+Download VendMatch, create your own workspace, and import your vendor or customer data.
 This repository distributes client installers and instructions. The development
 repository and its history remain separate.
 
-## Native Windows pilot — 2026.12.4.2
+## Native Windows pilot — 2026.12.8.1
 
-[Download Native Windows Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.4.2/VendMatch-Native-Windows-Setup.exe)
+[Download Native Windows Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.8.1/VendMatch-Native-Windows-Setup.exe)
 
-[Release notes and downloads](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.4.2)
-· [Getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.4.2/GETTING_STARTED_NATIVE.txt)
-· [SHA-256 checksums](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.4.2/SHA256SUMS.txt)
+[Release notes and downloads](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.8.1)
+· [Getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.8.1/GETTING_STARTED_NATIVE.txt)
+· [SHA-256 checksums](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.8.1/SHA256SUMS.txt)
 
-**Updating from native 2026.12.4.1:** this fixes the missing `native_workspace`
-module that caused a server error when loading cases. Close VendMatch, back up
-`app/data`, and install this corrected version into the same native folder.
-You do not need to uninstall or reimport your data. Accounts, batches, decisions
-and the saved key are retained.
+**New in this release:**
+
+- Native **Data quality**: completeness, uniqueness, supported-format summaries,
+  searchable field results and workbook assessment using the existing mapping.
+- Select **Vendor data** or **Customer data** when creating/revising an Excel import
+  profile. The choice stays with the profile and batch. The same matching rules
+  apply, with customer labels and CSV headers for customer datasets.
+- Vendor/customer decision memory is separate even if IDs and source names match.
+  Existing profiles and batches remain vendor data; source values are unchanged.
+
+**Updating an existing native installation:** close VendMatch, back up the complete
+`app/data` folder, then install into the same VendMatch Native folder. Accounts,
+batches, decisions and saved keys are retained. You do not need to reimport a batch
+that already has a quality scan. For customer data previously imported as vendors,
+create/revise a customer profile and import it as a new customer batch.
 
 Windows 10/11 x64 with .NET Framework 4.8 is required. Python is included.
 The native interface uses Windows controls; it does not need WebView2 or an
@@ -27,7 +37,8 @@ policy for unknown-publisher prompts.
 2. On first run, use the local setup-token file identified on the sign-in screen
    to create your own first administrator. The Start-menu **Open data folder**
    shortcut opens its location. Organization code is `default`.
-3. Import your own workbook with **Import vendor file** and its file structure.
+3. Import your own workbook with **Import data file**, choose Vendor data or Customer data in a new
+   file structure, map the fields and continue.
 4. For hosted chat, the **first installation administrator** opens **Chat Agent →
    Set API key**. Enter your own funded OpenAI project key. It is saved locally in
    `app/data/.env` and reused after restart. **Change API key** replaces it later.
@@ -86,15 +97,26 @@ Before updating, close VendMatch and back up the complete `app/data` folder.
 Install updates for the same Windows user into the same folder. Updates and
 uninstall retain data, accounts and the saved key. Reinstalling there reuses them.
 
-The corrected installer is tested with development application imports disabled.
-Checks cover case loading/paging, filters, history, exports, source comparison,
-accounts, saved keys, simulated chat and a real localhost backend, plus fresh
-install and upgrade from 2026.12.4.1 with data retention. The unchanged chat backend
-also passed live OpenAI tests with fictional data before the original release.
-Tests run on the development Windows system. Test on a separate client laptop before broad
-rollout. Data Quality is deferred; large-import memory/performance work remains
-outstanding, including some 100,000-row imports. This release does not claim to
-resolve all large-file crashes.
+The installer is tested using only its own bundled modules. Checks cover quality
+scans, customer imports and CSVs, case paging/search, history, exports, source
+comparison, users, saved keys, simulated chat, real localhost backend requests,
+fresh installation and upgrade from native 2026.12.4.2 with data retention.
+Tests run on the development Windows system. Validate on a client laptop before
+broad rollout. Large-import memory/performance limits remain, including some
+100,000-row imports; this release does not claim to resolve all large-file crashes.
+
+## Updated browser installer — 2026.12.8.1
+
+[Download Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.8.1/VendMatch-AI-Browser-Setup.exe)
+· [Browser getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.8.1/GETTING_STARTED_BROWSER.txt)
+
+The browser installer also includes the Vendor data / Customer data selector and
+customer terminology. Data quality remains available. It runs locally on the laptop,
+not as a hosted website. It uses the earlier `%LOCALAPPDATA%\Programs\VendMatch AI`
+installation folder and port 8766; the native installer has its own separate folder.
+To update a browser installation, close it and run the Browser installer into its
+existing folder. Data and saved keys are retained. There is no automatic migration
+between native and browser workspaces.
 
 ## Earlier browser and embedded-browser desktop pilot
 
