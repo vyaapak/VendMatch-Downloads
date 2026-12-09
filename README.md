@@ -4,15 +4,27 @@ Download VendMatch, create your own workspace, and import your vendor or custome
 This repository distributes client installers and instructions. The development
 repository and its history remain separate.
 
-## Native Windows pilot — 2026.12.8.1
+## Native Windows pilot — 2026.12.9.1
 
-[Download Native Windows Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.8.1/VendMatch-Native-Windows-Setup.exe)
+[Download Native Windows Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.9.1/VendMatch-Native-Windows-Setup.exe)
 
-[Release notes and downloads](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.8.1)
-· [Getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.8.1/GETTING_STARTED_NATIVE.txt)
-· [SHA-256 checksums](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.8.1/SHA256SUMS.txt)
+[Release notes and downloads](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.9.1)
+· [Getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.9.1/GETTING_STARTED_NATIVE.txt)
+· [SHA-256 checksums](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.9.1/SHA256SUMS.txt)
 
-**New in this release:**
+**New in both editions: Similar sounding names** flags English phonetic matches
+(such as Smith/Smyth), or more than 50% shared meaningful words in **each** name.
+Common legal endings are ignored; exactly 50% is insufficient. Evidence shows the
+original names and matching source rows. The new flag works with case filters,
+pattern counts and CSV export for both vendor and customer data. No AI key is
+needed for this matching rule. Candidates still require human review.
+
+**Reimport your source file to apply the new name rule to existing data.** Installing
+alone does not recalculate saved batches. Previous batches and review history are
+retained; the changed matching policy may require a new review after reimport.
+Very large common-name groups are held back from name search, with a notice.
+
+**Also included:**
 
 - Native **Data quality**: completeness, uniqueness, supported-format summaries,
   searchable field results and workbook assessment using the existing mapping.
@@ -100,15 +112,16 @@ uninstall retain data, accounts and the saved key. Reinstalling there reuses the
 The installer is tested using only its own bundled modules. Checks cover quality
 scans, customer imports and CSVs, case paging/search, history, exports, source
 comparison, users, saved keys, simulated chat, real localhost backend requests,
-fresh installation and upgrade from native 2026.12.4.2 with data retention.
+fresh installation and update data retention. Name-rule tests also cover strict
+thresholds, source-row evidence, customer mode, filters and exports.
 Tests run on the development Windows system. Validate on a client laptop before
 broad rollout. Large-import memory/performance limits remain, including some
 100,000-row imports; this release does not claim to resolve all large-file crashes.
 
-## Updated browser installer — 2026.12.8.2
+## Updated browser installer — 2026.12.9.1
 
-[Download Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.8.2/VendMatch-AI-Browser-Setup.exe)
-· [Browser getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.8.2/GETTING_STARTED_BROWSER.txt)
+[Download Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.9.1/VendMatch-AI-Browser-Setup.exe)
+· [Browser getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.9.1/GETTING_STARTED_BROWSER.txt)
 
 This browser update automatically opens Set API key after the first installation
 administrator signs in when no key is configured. It does not rely on a console
