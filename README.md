@@ -4,15 +4,27 @@ Download VendMatch, create your own workspace, and import your vendor or custome
 This repository distributes client installers and instructions. The development
 repository and its history remain separate.
 
-## Native Windows pilot — 2026.12.9.2
+## Native Windows pilot — 2026.12.9.3
 
-[Download Native Windows Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.9.2/VendMatch-Native-Windows-Setup.exe)
+[Download Native Windows Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.9.3/VendMatch-Native-Windows-Setup.exe)
 
-[Release notes and downloads](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.9.2)
-· [Getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.9.2/GETTING_STARTED_NATIVE.txt)
-· [SHA-256 checksums](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.9.2/SHA256SUMS.txt)
+[Release notes and downloads](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.9.3)
+· [Getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.9.3/GETTING_STARTED_NATIVE.txt)
+· [SHA-256 checksums](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.9.3/SHA256SUMS.txt)
 
-**New in both editions: ordinary CSV imports and reusable file structures.**
+**New: maximized Native workspace and password help in both editions.** Native
+opens maximized after sign-in and can be restored/minimized with the Windows
+controls. **Forgot password?** on sign-in explains reviewer/admin options.
+Administrators can reset reviewers through **Manage users → select user → Reset
+password**. The first installation administrator can recover their own account
+using the private code in `app/data/resolution_password_recovery.txt` (actual name
+shown in help), accessible through the edition's **Open data folder** shortcut.
+Supply that code, the original administrator email and a new password. Existing
+sessions are revoked, and the code is single-use; restart VendMatch afterward to
+create a new code for future recovery. Keep the code private. No reset email is
+sent, and an email address alone cannot reset an account.
+
+**Also included: ordinary CSV imports and reusable file structures.**
 Choose **Import data file → New file structure** (or **New CSV structure**), select
 your CSV, choose Vendor data or Customer data, map ID/name and optional fields,
 then save and import. Next time, select the saved profile and **Use this structure**.
@@ -131,10 +143,10 @@ Tests run on the development Windows system. Validate on a client laptop before
 broad rollout. Large-import memory/performance limits remain, including some
 100,000-row imports; this release does not claim to resolve all large-file crashes.
 
-## Updated browser installer — 2026.12.9.2
+## Updated browser installer — 2026.12.9.3
 
-[Download Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.9.2/VendMatch-AI-Browser-Setup.exe)
-· [Browser getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.9.2/GETTING_STARTED_BROWSER.txt)
+[Download Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.9.3/VendMatch-AI-Browser-Setup.exe)
+· [Browser getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.9.3/GETTING_STARTED_BROWSER.txt)
 
 This browser update automatically opens Set API key after the first installation
 administrator signs in when no key is configured. It does not rely on a console
