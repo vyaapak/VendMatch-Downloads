@@ -4,15 +4,28 @@ Download VendMatch, create your own workspace, and import your vendor or custome
 This repository distributes client installers and instructions. The development
 repository and its history remain separate.
 
-## Native Windows pilot — 2026.12.9.1
+## Native Windows pilot — 2026.12.9.2
 
-[Download Native Windows Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.9.1/VendMatch-Native-Windows-Setup.exe)
+[Download Native Windows Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.9.2/VendMatch-Native-Windows-Setup.exe)
 
-[Release notes and downloads](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.9.1)
-· [Getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.9.1/GETTING_STARTED_NATIVE.txt)
-· [SHA-256 checksums](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.9.1/SHA256SUMS.txt)
+[Release notes and downloads](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.9.2)
+· [Getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.9.2/GETTING_STARTED_NATIVE.txt)
+· [SHA-256 checksums](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.9.2/SHA256SUMS.txt)
 
-**New in both editions: Similar sounding names** flags English phonetic matches
+**New in both editions: ordinary CSV imports and reusable file structures.**
+Choose **Import data file → New file structure** (or **New CSV structure**), select
+your CSV, choose Vendor data or Customer data, map ID/name and optional fields,
+then save and import. Next time, select the saved profile and **Use this structure**.
+CSV and Excel can share a structure when column names and order match. Different
+layouts prompt for a revised/new mapping. All source columns and original CSV
+bytes are retained. Leading-zero IDs remain text; comma/semicolon/tab/pipe files
+and UTF-8, BOM-marked UTF-16 or Windows-1252 text are supported. Files need headers
+and data; the 100 MB upload and existing analysis/performance limits apply.
+
+Install into your existing edition's folder after closing VendMatch and backing
+up `app/data`. There is no need to uninstall or reset accounts/data/history/keys.
+
+**Also included: Similar sounding names** flags English phonetic matches
 (such as Smith/Smyth), or more than 50% shared meaningful words in **each** name.
 Common legal endings are ignored; exactly 50% is insufficient. Evidence shows the
 original names and matching source rows. The new flag works with case filters,
@@ -118,10 +131,10 @@ Tests run on the development Windows system. Validate on a client laptop before
 broad rollout. Large-import memory/performance limits remain, including some
 100,000-row imports; this release does not claim to resolve all large-file crashes.
 
-## Updated browser installer — 2026.12.9.1
+## Updated browser installer — 2026.12.9.2
 
-[Download Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.9.1/VendMatch-AI-Browser-Setup.exe)
-· [Browser getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.9.1/GETTING_STARTED_BROWSER.txt)
+[Download Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.9.2/VendMatch-AI-Browser-Setup.exe)
+· [Browser getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.9.2/GETTING_STARTED_BROWSER.txt)
 
 This browser update automatically opens Set API key after the first installation
 administrator signs in when no key is configured. It does not rely on a console
