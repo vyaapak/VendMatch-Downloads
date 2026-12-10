@@ -4,15 +4,35 @@ Download VendMatch, create your own workspace, and import your vendor or custome
 This repository distributes client installers and instructions. The development
 repository and its history remain separate.
 
-## Native Windows pilot — 2026.12.10.1
+## Native Windows pilot — 2026.12.10.2
 
-[Download Native Windows Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.10.1/VendMatch-Native-Windows-Setup.exe)
+[Download Native Windows Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.10.2/VendMatch-Native-Windows-Setup.exe)
 
-[Release notes and downloads](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.10.1)
-· [Getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.10.1/GETTING_STARTED_NATIVE.txt)
-· [SHA-256 checksums](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.10.1/SHA256SUMS.txt)
+[Release notes and downloads](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.10.2)
+· [Getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.10.2/GETTING_STARTED_NATIVE.txt)
+· [SHA-256 checksums](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.10.2/SHA256SUMS.txt)
 
-**New: clearer batch archiving and import-profile removal in both editions.**
+**New: optional Site IDs and shared customer/vendor identity matching.** Repeated
+rows with the same ID are grouped as one identity, retaining all contact, address
+and company rows. Blank or unmapped Site IDs do not block import, and an identity
+is not flagged against itself. JDE annotated headers such as Address Number
+[F03012] and Alpha Name [F0101] receive mapping suggestions. Review them and choose
+Vendor data or Customer data. Person/contact lists can use Customer data with ID
+and name mapped.
+
+**Address line 1 is a supported matching field again.** Usable normalized line-1
+agreement can flag a candidate, even when suites/line 2 differ. Shared premises
+require human review. NULL/dash/blank placeholders do not match. Individual Tax ID
+is also supported separately from business Tax ID. Existing phone, email/domain
+and name matching continues, with no automatic merging or identity decisions.
+
+**For existing profiles/batches:** choose **Revise Mapping** to map Address line 1
+and appropriate Tax ID fields, then reimport to apply the new policy. Older batches
+and review history are retained; changed policy may require fresh review. All source
+rows participate, including dated address records. Existing group/large-file limits
+remain. Close VendMatch, back up app/data and update in the same edition folder.
+
+**Also included: clearer batch archiving and import-profile removal in both editions.**
 These shared actions remain **administrator-only**. In **Data batches**, select
 **Archive batch** (Browser: **Archive**) to remove a dataset from review choices
 while retaining its data, decisions and history. Archived batches stay visible
@@ -156,10 +176,10 @@ Tests run on the development Windows system. Validate on a client laptop before
 broad rollout. Large-import memory/performance limits remain, including some
 100,000-row imports; this release does not claim to resolve all large-file crashes.
 
-## Updated browser installer — 2026.12.10.1
+## Updated browser installer — 2026.12.10.2
 
-[Download Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.10.1/VendMatch-AI-Browser-Setup.exe)
-· [Browser getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.10.1/GETTING_STARTED_BROWSER.txt)
+[Download Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.10.2/VendMatch-AI-Browser-Setup.exe)
+· [Browser getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.10.2/GETTING_STARTED_BROWSER.txt)
 
 This browser update automatically opens Set API key after the first installation
 administrator signs in when no key is configured. It does not rely on a console
