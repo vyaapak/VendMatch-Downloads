@@ -4,15 +4,28 @@ Download VendMatch, create your own workspace, and import your vendor or custome
 This repository distributes client installers and instructions. The development
 repository and its history remain separate.
 
-## Native Windows pilot — 2026.12.9.3
+## Native Windows pilot — 2026.12.10.1
 
-[Download Native Windows Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.9.3/VendMatch-Native-Windows-Setup.exe)
+[Download Native Windows Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.10.1/VendMatch-Native-Windows-Setup.exe)
 
-[Release notes and downloads](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.9.3)
-· [Getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.9.3/GETTING_STARTED_NATIVE.txt)
-· [SHA-256 checksums](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.9.3/SHA256SUMS.txt)
+[Release notes and downloads](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.10.1)
+· [Getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.10.1/GETTING_STARTED_NATIVE.txt)
+· [SHA-256 checksums](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.10.1/SHA256SUMS.txt)
 
-**New: maximized Native workspace and password help in both editions.** Native
+**New: clearer batch archiving and import-profile removal in both editions.**
+These shared actions remain **administrator-only**. In **Data batches**, select
+**Archive batch** (Browser: **Archive**) to remove a dataset from review choices
+while retaining its data, decisions and history. Archived batches stay visible
+by default and can be restored. Native now refreshes review choices immediately
+and clears cached cases/paging when no active batches remain.
+
+In **Import Profiles**, select a structure and **Remove from import list** (Browser:
+use its profile-card button). After both confirmations, it leaves current and future
+import choices. Its database record/mapping and existing imported batches/decisions
+are retained. This hides the shared profile for everyone in the organization;
+it is not permanent deletion. Existing batches still show their saved mapping.
+
+**Also included: maximized Native workspace and password help in both editions.** Native
 opens maximized after sign-in and can be restored/minimized with the Windows
 controls. **Forgot password?** on sign-in explains reviewer/admin options.
 Administrators can reset reviewers through **Manage users → select user → Reset
@@ -143,10 +156,10 @@ Tests run on the development Windows system. Validate on a client laptop before
 broad rollout. Large-import memory/performance limits remain, including some
 100,000-row imports; this release does not claim to resolve all large-file crashes.
 
-## Updated browser installer — 2026.12.9.3
+## Updated browser installer — 2026.12.10.1
 
-[Download Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.9.3/VendMatch-AI-Browser-Setup.exe)
-· [Browser getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.9.3/GETTING_STARTED_BROWSER.txt)
+[Download Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.10.1/VendMatch-AI-Browser-Setup.exe)
+· [Browser getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.10.1/GETTING_STARTED_BROWSER.txt)
 
 This browser update automatically opens Set API key after the first installation
 administrator signs in when no key is configured. It does not rely on a console
