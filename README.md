@@ -4,13 +4,22 @@ Download VendMatch, create your own workspace, and import your vendor or custome
 This repository distributes client installers and instructions. The development
 repository and its history remain separate.
 
-## Native Windows pilot — 2026.12.11.2
+## Native Windows pilot — 2026.12.11.3
 
-[Download Native Windows Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.2/VendMatch-Native-Windows-Setup.exe)
+[Download Native Windows Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.3/VendMatch-Native-Windows-Setup.exe)
 
-[Release notes and downloads](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.11.2)
-· [Getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.2/GETTING_STARTED_NATIVE.txt)
-· [SHA-256 checksums](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.2/SHA256SUMS.txt)
+[Release notes and downloads](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.11.3)
+· [Getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.3/GETTING_STARTED_NATIVE.txt)
+· [SHA-256 checksums](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.3/SHA256SUMS.txt)
+
+**New: faster complete imports in both editions.** The importer reuses prepared
+source rows, name forms and company-level evidence instead of repeating the work
+for every candidate pair. Name candidates expand one identity at a time to reduce
+memory use. All rows are processed; this is not a sample-only duplicate check.
+Formula caches and original source bytes are preserved. Matching thresholds,
+evidence and review fingerprints stay the same. Existing data, saved profiles,
+decisions and API settings survive updates. Close VendMatch, back up app/data and
+update in the same edition folder; reimport to use the faster pipeline.
 
 **New: DuckDB analysis in both editions.** Source-data queries used by Chat Agent
 and Open imported data now run on DuckDB analysis files. DuckDB also groups the
@@ -198,10 +207,10 @@ Tests run on the development Windows system. Validate on a client laptop before
 broad rollout. Large-import memory/performance limits remain, including some
 100,000-row imports; this release does not claim to resolve all large-file crashes.
 
-## Updated browser installer — 2026.12.11.2
+## Updated browser installer — 2026.12.11.3
 
-[Download Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.2/VendMatch-AI-Browser-Setup.exe)
-· [Browser getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.2/GETTING_STARTED_BROWSER.txt)
+[Download Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.3/VendMatch-AI-Browser-Setup.exe)
+· [Browser getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.3/GETTING_STARTED_BROWSER.txt)
 
 This browser update automatically opens Set API key after the first installation
 administrator signs in when no key is configured. It does not rely on a console
