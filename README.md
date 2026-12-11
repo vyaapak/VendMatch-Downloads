@@ -4,13 +4,26 @@ Download VendMatch, create your own workspace, and import your vendor or custome
 This repository distributes client installers and instructions. The development
 repository and its history remain separate.
 
-## Native Windows pilot — 2026.12.11.1
+## Native Windows pilot — 2026.12.11.2
 
-[Download Native Windows Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.1/VendMatch-Native-Windows-Setup.exe)
+[Download Native Windows Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.2/VendMatch-Native-Windows-Setup.exe)
 
-[Release notes and downloads](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.11.1)
-· [Getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.1/GETTING_STARTED_NATIVE.txt)
-· [SHA-256 checksums](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.1/SHA256SUMS.txt)
+[Release notes and downloads](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.11.2)
+· [Getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.2/GETTING_STARTED_NATIVE.txt)
+· [SHA-256 checksums](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.2/SHA256SUMS.txt)
+
+**New: DuckDB analysis in both editions.** Source-data queries used by Chat Agent
+and Open imported data now run on DuckDB analysis files. DuckDB also groups the
+normalized keys used to identify duplicate candidates. SQLite retains accounts,
+passwords, saved mappings, review cases/decisions and the original source snapshots
+for recovery. There is no new database account or configuration step.
+
+New imports prepare analysis before the complete batch appears. Older retained
+batches prepare an analysis file on first use, which can take longer. A missing or
+damaged-header analysis file is rebuilt from its retained source copy. Updates
+preserve data and decisions; back up the entire app/data folder. Reimport to
+regenerate candidates. English phonetic/shared-word rules and human review remain.
+Grouping/totals benefit most; every lookup or full import is not guaranteed faster.
 
 **New: fast preview and staged import in Native and Browser.** Upload a CSV or
 Excel file once, review its headers and up to 50 sample rows, then confirm or
@@ -19,7 +32,7 @@ Full-file validation and matching run after confirmation, with progress and a
 Cancel import button. A failed or cancelled import publishes no partial batch.
 All source columns and original file contents are retained on success. Preview
 statistics describe only the sample. Large Excel files can still take time to
-process completely. This release keeps SQLite; DuckDB remains a separate benchmark.
+process completely. This release uses the hybrid analysis backend described above.
 
 **New: optional Site IDs and shared customer/vendor identity matching.** Repeated
 rows with the same ID are grouped as one identity, retaining all contact, address
@@ -185,10 +198,10 @@ Tests run on the development Windows system. Validate on a client laptop before
 broad rollout. Large-import memory/performance limits remain, including some
 100,000-row imports; this release does not claim to resolve all large-file crashes.
 
-## Updated browser installer — 2026.12.11.1
+## Updated browser installer — 2026.12.11.2
 
-[Download Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.1/VendMatch-AI-Browser-Setup.exe)
-· [Browser getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.1/GETTING_STARTED_BROWSER.txt)
+[Download Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.2/VendMatch-AI-Browser-Setup.exe)
+· [Browser getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.2/GETTING_STARTED_BROWSER.txt)
 
 This browser update automatically opens Set API key after the first installation
 administrator signs in when no key is configured. It does not rely on a console
