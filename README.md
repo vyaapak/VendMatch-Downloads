@@ -4,13 +4,20 @@ Download VendMatch, create your own workspace, and import your vendor or custome
 This repository distributes client installers and instructions. The development
 repository and its history remain separate.
 
-## Native Windows pilot — 2026.12.11.4
+## Native Windows pilot — 2026.12.11.5
 
-[Download Native Windows Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.4/VendMatch-Native-Windows-Setup.exe)
+[Download Native Windows Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.5/VendMatch-Native-Windows-Setup.exe)
 
-[Release notes and downloads](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.11.4)
-· [Getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.4/GETTING_STARTED_NATIVE.txt)
-· [SHA-256 checksums](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.4/SHA256SUMS.txt)
+[Release notes and downloads](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.11.5)
+· [Getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.5/GETTING_STARTED_NATIVE.txt)
+· [SHA-256 checksums](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.5/SHA256SUMS.txt)
+
+**New: quicker preparation of older batches.** The same 247,668-case FIN batch
+prepared its review index in 14.4 seconds versus 55.5 seconds previously on the
+test laptop (about 74% less waiting). A small, bounded group of local workers
+shares the preparation; the complete index is published together. Existing
+prepared batches open normally without rebuilding. Performance depends on the
+laptop. Original evidence and review decisions stay unchanged.
 
 **New: faster review screens in both editions.** Case Analysis and Review loads
 50 cases at a time. Evidence windows load only the selected pair; review history
@@ -216,10 +223,10 @@ Tests run on the development Windows system. Validate on a client laptop before
 broad rollout. Large-import memory/performance limits remain, including some
 100,000-row imports; this release does not claim to resolve all large-file crashes.
 
-## Updated browser installer — 2026.12.11.4
+## Updated browser installer — 2026.12.11.5
 
-[Download Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.4/VendMatch-AI-Browser-Setup.exe)
-· [Browser getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.4/GETTING_STARTED_BROWSER.txt)
+[Download Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.5/VendMatch-AI-Browser-Setup.exe)
+· [Browser getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.5/GETTING_STARTED_BROWSER.txt)
 
 This browser update automatically opens Set API key after the first installation
 administrator signs in when no key is configured. It does not rely on a console
