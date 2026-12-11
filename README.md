@@ -4,13 +4,22 @@ Download VendMatch, create your own workspace, and import your vendor or custome
 This repository distributes client installers and instructions. The development
 repository and its history remain separate.
 
-## Native Windows pilot — 2026.12.10.2
+## Native Windows pilot — 2026.12.11.1
 
-[Download Native Windows Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.10.2/VendMatch-Native-Windows-Setup.exe)
+[Download Native Windows Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.1/VendMatch-Native-Windows-Setup.exe)
 
-[Release notes and downloads](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.10.2)
-· [Getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.10.2/GETTING_STARTED_NATIVE.txt)
-· [SHA-256 checksums](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.10.2/SHA256SUMS.txt)
+[Release notes and downloads](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.11.1)
+· [Getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.1/GETTING_STARTED_NATIVE.txt)
+· [SHA-256 checksums](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.1/SHA256SUMS.txt)
+
+**New: fast preview and staged import in Native and Browser.** Upload a CSV or
+Excel file once, review its headers and up to 50 sample rows, then confirm or
+revise the mapping. Saved structures work with either format when headers match.
+Full-file validation and matching run after confirmation, with progress and a
+Cancel import button. A failed or cancelled import publishes no partial batch.
+All source columns and original file contents are retained on success. Preview
+statistics describe only the sample. Large Excel files can still take time to
+process completely. This release keeps SQLite; DuckDB remains a separate benchmark.
 
 **New: optional Site IDs and shared customer/vendor identity matching.** Repeated
 rows with the same ID are grouped as one identity, retaining all contact, address
@@ -176,10 +185,10 @@ Tests run on the development Windows system. Validate on a client laptop before
 broad rollout. Large-import memory/performance limits remain, including some
 100,000-row imports; this release does not claim to resolve all large-file crashes.
 
-## Updated browser installer — 2026.12.10.2
+## Updated browser installer — 2026.12.11.1
 
-[Download Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.10.2/VendMatch-AI-Browser-Setup.exe)
-· [Browser getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.10.2/GETTING_STARTED_BROWSER.txt)
+[Download Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.1/VendMatch-AI-Browser-Setup.exe)
+· [Browser getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.1/GETTING_STARTED_BROWSER.txt)
 
 This browser update automatically opens Set API key after the first installation
 administrator signs in when no key is configured. It does not rely on a console
