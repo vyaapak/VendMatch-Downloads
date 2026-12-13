@@ -4,13 +4,30 @@ Download VendMatch, create your own workspace, and import your vendor or custome
 This repository distributes client installers and instructions. The development
 repository and its history remain separate.
 
-## Native Windows pilot — 2026.12.11.5
+## Choose your Windows edition — 2026.12.13.1
 
-[Download Native Windows Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.5/VendMatch-Native-Windows-Setup.exe)
+| Edition | Interface | Installer |
+| --- | --- | --- |
+| Desktop | The same web interface as Browser, inside a maximized Windows window | [Desktop Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.13.1/VendMatch-AI-Desktop-Setup.exe) |
+| Browser | Opens in your web browser | [Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.13.1/VendMatch-AI-Browser-Setup.exe) |
+| Native | Separate Windows controls | [Native Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.13.1/VendMatch-Native-Windows-Setup.exe) |
 
-[Release notes and downloads](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.11.5)
-· [Getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.5/GETTING_STARTED_NATIVE.txt)
-· [SHA-256 checksums](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.5/SHA256SUMS.txt)
+Desktop and Browser share one interface, application folder and data. Choose one
+installer; either can open the shared local workspace. Native installs separately.
+All three contain the latest import, DuckDB, review paging, evidence and older-batch
+preparation improvements. Close the running application before updating.
+
+Desktop now starts without a console key prompt. The first administrator can set
+the API key on screen, exactly as in Browser, or cancel and use matching/review.
+WebView2 Runtime is required by Desktop; setup checks for it.
+
+## Native Windows pilot — 2026.12.13.1
+
+[Download Native Windows Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.13.1/VendMatch-Native-Windows-Setup.exe)
+
+[Release notes and downloads](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.13.1)
+· [Getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.13.1/GETTING_STARTED_NATIVE.txt)
+· [SHA-256 checksums](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.13.1/SHA256SUMS.txt)
 
 **New: quicker preparation of older batches.** The same 247,668-case FIN batch
 prepared its review index in 14.4 seconds versus 55.5 seconds previously on the
@@ -19,7 +36,7 @@ shares the preparation; the complete index is published together. Existing
 prepared batches open normally without rebuilding. Performance depends on the
 laptop. Original evidence and review decisions stay unchanged.
 
-**New: faster review screens in both editions.** Case Analysis and Review loads
+**New: faster review screens in all three editions.** Case Analysis and Review loads
 50 cases at a time. Evidence windows load only the selected pair; review history
 loads when expanded. Search, status and duplicate-pattern filters work together,
 and exports include all matching cases. Existing batches prepare a small review
@@ -28,7 +45,7 @@ New imports prepare that index before the batch is published. Matching rules,
 source evidence, users and saved decisions are preserved. Update in the same
 edition folder after closing VendMatch; no reset or reimport is required.
 
-**New: faster complete imports in both editions.** The importer reuses prepared
+**New: faster complete imports in all three editions.** The importer reuses prepared
 source rows, name forms and company-level evidence instead of repeating the work
 for every candidate pair. Name candidates expand one identity at a time to reduce
 memory use. All rows are processed; this is not a sample-only duplicate check.
@@ -37,7 +54,7 @@ evidence and review fingerprints stay the same. Existing data, saved profiles,
 decisions and API settings survive updates. Close VendMatch, back up app/data and
 update in the same edition folder; reimport to use the faster pipeline.
 
-**New: DuckDB analysis in both editions.** Source-data queries used by Chat Agent
+**New: DuckDB analysis in all three editions.** Source-data queries used by Chat Agent
 and Open imported data now run on DuckDB analysis files. DuckDB also groups the
 normalized keys used to identify duplicate candidates. SQLite retains accounts,
 passwords, saved mappings, review cases/decisions and the original source snapshots
@@ -223,10 +240,10 @@ Tests run on the development Windows system. Validate on a client laptop before
 broad rollout. Large-import memory/performance limits remain, including some
 100,000-row imports; this release does not claim to resolve all large-file crashes.
 
-## Updated browser installer — 2026.12.11.5
+## Updated browser installer — 2026.12.13.1
 
-[Download Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.5/VendMatch-AI-Browser-Setup.exe)
-· [Browser getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.11.5/GETTING_STARTED_BROWSER.txt)
+[Download Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.13.1/VendMatch-AI-Browser-Setup.exe)
+· [Browser getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.13.1/GETTING_STARTED_BROWSER.txt)
 
 This browser update automatically opens Set API key after the first installation
 administrator signs in when no key is configured. It does not rely on a console
@@ -251,7 +268,7 @@ The earlier **2026.12.1.1** release remains available unchanged:
 | Earlier Browser | [Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.1.1/VendMatch-AI-Browser-Setup.exe) |
 
 [Earlier release and setup instructions](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.1.1).
-The earlier Desktop uses WebView2. The Browser edition runs a service on the
+The web-based Desktop uses WebView2. The Browser edition runs a service on the
 client laptop, rather than deploying an internet-hosted website. The new native
 release does not update those older installers.
 
