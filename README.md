@@ -3,16 +3,16 @@
 Download a **clean Desktop or Browser installer**, activate your own administrator,
 add your users, and import your own vendor/customer files.
 
-## Customer downloads — 2026.12.13.1
+## Customer downloads — 2026.12.13.2
 
 | Edition | Interface | Download |
 | --- | --- | --- |
-| Desktop | The Browser interface in its own maximized Windows window | [Desktop Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.13.1/VendMatch-AI-Desktop-Setup.exe) |
-| Browser | Opens the same interface in your web browser | [Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.13.1/VendMatch-AI-Browser-Setup.exe) |
+| Desktop | The Browser interface in its own maximized Windows window | [Desktop Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.13.2/VendMatch-AI-Desktop-Setup.exe) |
+| Browser | Opens the same interface in your web browser | [Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.13.2/VendMatch-AI-Browser-Setup.exe) |
 
-[Getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.13.1/GETTING_STARTED.txt)
-· [Release notes](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.13.1)
-· [SHA-256 checksums](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.13.1/SHA256SUMS.txt)
+[Getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.13.2/GETTING_STARTED.txt)
+· [Release notes](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.13.2)
+· [SHA-256 checksums](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.13.2/SHA256SUMS.txt)
 
 Desktop and Browser share one interface, installation folder and local workspace.
 Choose either installer. Close the running application before updating or switching
