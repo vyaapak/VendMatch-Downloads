@@ -3,16 +3,16 @@
 Download a **clean Desktop or Browser installer**, activate your own administrator,
 add your users, and import your own vendor/customer files.
 
-## Customer downloads — 2026.12.13.2
+## Customer downloads — 2026.12.15.1
 
 | Edition | Interface | Download |
 | --- | --- | --- |
-| Desktop | The Browser interface in its own maximized Windows window | [Desktop Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.13.2/VendMatch-AI-Desktop-Setup.exe) |
-| Browser | Opens the same interface in your web browser | [Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.13.2/VendMatch-AI-Browser-Setup.exe) |
+| Desktop | The Browser interface in its own maximized Windows window | [Desktop Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.15.1/VendMatch-AI-Desktop-Setup.exe) |
+| Browser | Opens the same interface in your web browser | [Browser Setup](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.15.1/VendMatch-AI-Browser-Setup.exe) |
 
-[Getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.13.2/GETTING_STARTED.txt)
-· [Release notes](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.13.2)
-· [SHA-256 checksums](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.13.2/SHA256SUMS.txt)
+[Getting started](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.15.1/GETTING_STARTED.txt)
+· [Release notes](https://github.com/vyaapak/VendMatch-Downloads/releases/tag/v2026.12.15.1)
+· [SHA-256 checksums](https://github.com/vyaapak/VendMatch-Downloads/releases/download/v2026.12.15.1/SHA256SUMS.txt)
 
 Desktop and Browser share one interface, installation folder and local workspace.
 Choose either installer. Close the running application before updating or switching
@@ -34,7 +34,10 @@ own accounts and imports their own files.
 3. Set the organization's name and your administrator email/password.
 4. Sign in and use **Manage users** to add reviewers and other users.
 5. Import your files and confirm their column mapping.
-6. Optionally configure your own OpenAI key on screen to use Chat Agent.
+6. Optionally configure your own OpenAI key on screen to use Chat Agent. Open
+   **AI settings**, load and select a model, then **Save model** and **Test AI connection**.
+   Only the installation administrator can manage this shared connection. The test
+   sends no vendor/customer data and may incur a small OpenAI API charge.
 
 Administrator activation and adding users were tested on independent fresh
 installations. A second installation contained none of the first customer's
@@ -57,6 +60,7 @@ Back up the complete `app/data` folder before updates.
 - Case review, evidence/context, specialist workflow, data quality and review history.
 - DuckDB analysis, paged review lists, faster evidence loading and bounded older-batch preparation.
 - Optional Chat Agent using the customer's own provider key. Matching/review work without it.
+- Administrator AI model selection and Test AI connection, with no business data sent by the test.
 
 Desktop and Browser use the same tested performance engine. Earlier FIN preparation
 measurements improved from 55.5 to 14.4 seconds; laptop performance varies.
